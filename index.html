@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeZone API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="current-section">
+        <h1>TimeZone API</h1>
+        <h2>Your Current Time Zone</h2>
+        <div class="display-box" id="current-timezone">
+            <p>Name Of Time Zone : <span id="curr-name"></span></p>
+            <div class="row">
+                <p>Lat: <span id="curr-lat"></span></p>
+                <p>Long: <span id="curr-lon"></span></p>
+            </div>
+            <p>Offset STD: <span id="curr-std"></span></p>
+            <p>Offset STD Seconds : <span id="curr-std-sec"></span></p>
+            <p>Offset DST : <span id="curr-dst"></span></p>
+            <p>Offset DST Seconds: <span id="curr-dst-sec"></span></p>
+            <p>Country: <span id="curr-country"></span></p>
+            <p>Postcode: <span id="curr-post"></span></p>
+            <p>City: <span id="curr-city"></span></p>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <h2>Enter Address</h2>
+        <div class="input-container">
+            <input type="text" id="address-input" placeholder="Address">
+            <button id="submit-btn">Submit</button>
+            <p id="error-msg" class="error"></p>
+        </div>
+
+        <div id="result-container" style="display: none;">
+            <h2>Your result</h2>
+            <div class="display-box result-box">
+                <p>Name Of Time Zone : <span id="res-name"></span></p>
+                <div class="row">
+                    <p>Lat: <span id="res-lat"></span></p>
+                    <p>Long: <span id="res-lon"></span></p>
+                </div>
+                <p>Offset STD: <span id="res-std"></span></p>
+                <p>Offset STD Seconds : <span id="res-std-sec"></span></p>
+                <p>Offset DST : <span id="res-dst"></span></p>
+                <p>Offset DST Seconds: <span id="res-dst-sec"></span></p>
+                <p>Country: <span id="res-country"></span></p>
+                <p>Postcode: <span id="res-post"></span></p>
+                <p>City: <span id="res-city"></span></p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
